@@ -664,7 +664,7 @@ body{background:#eef2f7!important;color:#172033!important}.wrap{padding:16px 18p
   <section class="panel" id="contentPanel"><div id="contentArea"></div></section>
 </div>
 <script>
-const PFV_FILTERS_KEY='pfv_filters_v9';
+const PFV_FILTERS_KEY='pfv_filters_v10';
 function pfvGetFilters(){ try { return JSON.parse(localStorage.getItem(PFV_FILTERS_KEY)||'{}'); } catch(e){ return {}; } }
 function pfvSetFilters(patch){ const cur=pfvGetFilters(); const next={...cur,...patch}; try { localStorage.setItem(PFV_FILTERS_KEY, JSON.stringify(next)); } catch(e){} return next; }
 function pfvBindFilterSync(ids){
